@@ -9,7 +9,6 @@ import torch.nn.functional as F
 
 from PIL import Image
 
-import args
 
 
 def check_dir(base):

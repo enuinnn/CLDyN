@@ -11,7 +11,6 @@ import torchvision
 from PIL import Image
 from kornia.geometry import vflip, hflip
 
-from yolo.utils.general import segments2boxes
 
 
 class TrainDataset(data.Dataset):
@@ -148,6 +147,7 @@ class TrainDataset_od(data.Dataset):
         return img
 
     def read_label(self, path):
+        from yolo.utils.general import segments2boxes
         with open(path) as f:
             lb = [x.split() for x in f.read().strip().splitlines() if len(x)]
             if any(len(x) > 6 for x in lb):

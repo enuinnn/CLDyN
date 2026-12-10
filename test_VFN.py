@@ -35,7 +35,7 @@ net.to(device)
 checkpoint = torch.load(args.test_checkpoint_path)
 net.load_state_dict(checkpoint['net'])
 
-datasets_name = ['M3FD_Detection', 'FMB', 'VT5000']
+datasets_name = ['FMB']
 
 def test(net, test_data_iter, save_img_dir):
     for step, (vis, ir, file_dir) in tqdm(enumerate(test_data_iter)):
