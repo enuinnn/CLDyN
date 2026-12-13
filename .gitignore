@@ -6,3 +6,6 @@ datasets_synth/
 __pycache__/
 *.pyc
 *.pth
+yolov5/
+weights/
+runs/
